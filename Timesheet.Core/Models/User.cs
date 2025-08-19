@@ -14,5 +14,5 @@ public class User
 
     public DateTime UpdatedAt {get; set;}
 
-    public ICollection<Timesheet> Timesheets {get; set;} = new List<Timesheet>();
+    public ICollection<TimesheetRecord> Timesheets {get; set;} = new List<TimesheetRecord>();
 }

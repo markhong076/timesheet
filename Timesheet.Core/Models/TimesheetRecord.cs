@@ -1,6 +1,6 @@
 namespace Timesheet.Core.Models;
 
-public class Timesheet
+public class TimesheetRecord
 {
     public Guid Id {get; set;}
 

@@ -17,12 +17,20 @@ builder.Services.AddControllers(); // <-- MVC controllers
 // Repositories
 builder.Services.AddScoped<IUserRepository, UserRepository>();
 builder.Services.AddScoped<ITimesheetRepository, TimesheetRepository>();
-builder.Services.AddScoped<ILineItemRepository, LineItemRepository>();
 
 // Services
 builder.Services.AddScoped<IUserService, UserService>();
 builder.Services.AddScoped<ITimesheetService, TimesheetService>();
 
 var app = builder.Build();
+
+app.Use(async (ctx, next) =>
+{
+    await next();
+    var ep = ctx.GetEndpoint();
+    Console.WriteLine($"[{DateTime.Now:HH:mm:ss}] {ctx.Request.Method} {ctx.Request.Path} → " +
+                      (ep?.DisplayName ?? "no endpoint") + $" → {ctx.Response.StatusCode}");
+});
+
 app.MapControllers(); // <-- enable attribute-routed controllers
 app.Run();

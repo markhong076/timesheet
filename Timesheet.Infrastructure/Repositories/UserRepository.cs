@@ -18,6 +18,10 @@ public class UserRepository : IUserRepository
         return user;
     }
 
+    public Task<bool> ExistsByIdAsync(Guid id, CancellationToken ct) =>
+        _db.Users.AnyAsync(u => u.Id == id, ct);
+
     public Task<User?> GetByIdAsync(Guid id, CancellationToken ct) =>
         _db.Users.AsNoTracking().FirstOrDefaultAsync(u => u.Id == id, ct);
+        
 }

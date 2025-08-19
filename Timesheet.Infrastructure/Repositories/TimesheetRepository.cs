@@ -8,27 +8,27 @@ public class TimesheetRepository : ITimesheetRepository
     private readonly AppDbContext _db;
     public TimesheetRepository(AppDbContext db) => _db = db;
 
-    public async Task<Timesheet> AddAsync(Timesheet ts, CancellationToken ct)
+    public async Task<TimesheetRecord> AddAsync(TimesheetRecord ts, CancellationToken ct)
     {
         _db.Timesheets.Add(ts);
         await _db.SaveChangesAsync(ct);
         return ts;
     }
 
-    public Task<Timesheet?> GetByIdAsync(Guid id, bool includeItems, CancellationToken ct)
+    public Task<TimesheetRecord?> GetByIdAsync(Guid id, bool includeItems, CancellationToken ct)
     {
         var q = _db.Timesheets.AsNoTracking().Where(t => t.Id == id);
         if (includeItems) q = q.Include(t => t.LineItems.OrderBy(li => li.WorkDate));
         return q.FirstOrDefaultAsync(ct);
     }
 
-    public async Task UpdateAsync(Timesheet ts, CancellationToken ct)
+    public async Task UpdateAsync(TimesheetRecord ts, CancellationToken ct)
     {
         _db.Timesheets.Update(ts);
         await _db.SaveChangesAsync(ct);
     }
 
-    public Task<List<Timesheet>> ListByUserAsync(Guid userId, CancellationToken ct) =>
+    public Task<List<TimesheetRecord>> ListByUserAsync(Guid userId, CancellationToken ct) =>
         _db.Timesheets.AsNoTracking()
             .Where(t => t.UserId == userId)
             .OrderByDescending(t => t.CreatedAt)

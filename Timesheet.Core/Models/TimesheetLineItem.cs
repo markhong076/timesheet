@@ -2,9 +2,11 @@ namespace Timesheet.Core.Models;
 
 public class TimesheetLineItem
 {
+    public Guid Id {get; set;}
+
     public Guid TimesheetId {get; set;}
 
-    public Timesheet? Timesheet {get; set;}
+    public TimesheetRecord? Timesheet {get; set;}
 
     public DateOnly WorkDate {get; set;}
     

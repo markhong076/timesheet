@@ -11,7 +11,7 @@ public class AppDbContext : DbContext
     public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
     public DbSet<User> Users => Set<User>();
-    public DbSet<Timesheet> Timesheets => Set<Timesheet>();
+    public DbSet<TimesheetRecord> Timesheets => Set<TimesheetRecord>();
     public DbSet<TimesheetLineItem> TimesheetLineItems => Set<TimesheetLineItem>();
 
     // (Optional) if you created a read-only model for the totals view
@@ -40,7 +40,7 @@ public class AppDbContext : DbContext
         });
 
         // TIMESHEETS
-        modelBuilder.Entity<Timesheet>(eb =>
+        modelBuilder.Entity<TimesheetRecord>(eb =>
         {
             eb.ToTable("timesheets");
             eb.HasKey(x => x.Id);
@@ -71,8 +71,8 @@ public class AppDbContext : DbContext
         modelBuilder.Entity<TimesheetLineItem>(eb =>
         {
             eb.ToTable("timesheet_line_items");
-            eb.HasKey(x => x.TimesheetId);
-            eb.Property(x => x.TimesheetId).ValueGeneratedOnAdd();
+            eb.HasKey(x => x.Id);
+            eb.Property(x => x.Id).ValueGeneratedOnAdd();
 
             // Use DateOnly if your entity uses DateOnly; keep column as date
             eb.Property(x => x.WorkDate)
@@ -100,20 +100,6 @@ public class AppDbContext : DbContext
             eb.HasIndex(x => x.TimesheetId);
             eb.HasIndex(x => x.WorkDate);
         });
-
-        // ===== Optional: map the totals VIEW (compute-on-read) =====
-        // If you created a class like:
-        // public sealed class TimesheetTotals { public Guid TimesheetId; public int Total_Time_Minutes; public decimal Total_Cost; }
-        // and a SQL view named v_timesheet_totals, map it read-only:
-        //
-        // modelBuilder.Entity<TimesheetTotals>(eb =>
-        // {
-        //     eb.HasNoKey();
-        //     eb.ToView("v_timesheet_totals"); // Postgres view
-        //     eb.Property<int>("total_time_minutes");
-        //     eb.Property<decimal>("total_cost");
-        //     eb.Property<Guid>("timesheet_id");
-        // });
 
         base.OnModelCreating(modelBuilder);
     }

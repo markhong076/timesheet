@@ -16,10 +16,12 @@ public class TimesheetService : ITimesheetService
 
     public async Task<TimesheetResponse> CreateAsync(CreateTimesheetRequest req, CancellationToken ct)
     {
-        if (!await _users.EmailExistsAsync(req.UserId.ToString(), ct)) { /* optional sanity if needed */ }
+        if (!await _users.ExistsByIdAsync(req.UserId, ct)) {
+            throw new KeyNotFoundException("User not found");
+        }
         if (req.Rate < 0) throw new ArgumentOutOfRangeException(nameof(req.Rate));
 
-        var ts = new Timesheet
+        var ts = new TimesheetRecord
         {
             UserId = req.UserId,
             Description = req.Description,
