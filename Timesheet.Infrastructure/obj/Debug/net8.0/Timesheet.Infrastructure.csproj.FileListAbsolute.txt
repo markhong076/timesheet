@@ -13,3 +13,6 @@
 /Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Infrastructure/obj/Debug/net8.0/Timesheet.Infrastructure.pdb
 /Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Infrastructure/obj/Debug/net8.0/Timesheet.Infrastructure.genruntimeconfig.cache
 /Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Infrastructure/obj/Debug/net8.0/ref/Timesheet.Infrastructure.dll
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Infrastructure/bin/Debug/net8.0/Timesheet.Core.dll
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Infrastructure/bin/Debug/net8.0/Timesheet.Core.pdb
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Infrastructure/obj/Debug/net8.0/Timeshee.E3246C31.Up2Date

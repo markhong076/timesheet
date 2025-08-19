@@ -966,6 +966,16 @@
         "build": {
           "buildTransitive/net6.0/_._": {}
         }
+      },
+      "Timesheet.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Timesheet.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Timesheet.Core.dll": {}
+        }
       }
     }
   },
@@ -2893,13 +2903,19 @@
         "system.threading.channels.nuspec",
         "useSharedDesignerContext.txt"
       ]
+    },
+    "Timesheet.Core/1.0.0": {
+      "type": "project",
+      "path": "../Timesheet.Core/Timesheet.Core.csproj",
+      "msbuildProject": "../Timesheet.Core/Timesheet.Core.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
       "Microsoft.EntityFrameworkCore >= 9.0.0",
       "Microsoft.EntityFrameworkCore.Design >= 9.0.0",
-      "Npgsql.EntityFrameworkCore.PostgreSQL >= 9.0.0"
+      "Npgsql.EntityFrameworkCore.PostgreSQL >= 9.0.0",
+      "Timesheet.Core >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -2926,7 +2942,11 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/Timesheet.Core.csproj": {
+              "projectPath": "/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/Timesheet.Core.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

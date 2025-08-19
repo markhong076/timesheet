@@ -750,7 +750,8 @@
       "Timesheet.Infrastructure/1.0.0": {
         "dependencies": {
           "Microsoft.EntityFrameworkCore": "9.0.0",
-          "Npgsql.EntityFrameworkCore.PostgreSQL": "9.0.0"
+          "Npgsql.EntityFrameworkCore.PostgreSQL": "9.0.0",
+          "Timesheet.Core": "1.0.0"
         },
         "runtime": {
           "Timesheet.Infrastructure.dll": {}
