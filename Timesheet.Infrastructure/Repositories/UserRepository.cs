@@ -23,5 +23,7 @@ public class UserRepository : IUserRepository
 
     public Task<User?> GetByIdAsync(Guid id, CancellationToken ct) =>
         _db.Users.AsNoTracking().FirstOrDefaultAsync(u => u.Id == id, ct);
-        
+    
+    public Task<User?> GetByEmailAsync(string email, CancellationToken ct) => 
+        _db.Users.FirstOrDefaultAsync(u => u.Email == email, ct);
 }

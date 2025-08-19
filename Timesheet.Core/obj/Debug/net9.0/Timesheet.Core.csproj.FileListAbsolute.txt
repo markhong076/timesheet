@@ -1,0 +1,12 @@
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/bin/Debug/net9.0/Timesheet.Core.deps.json
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/bin/Debug/net9.0/Timesheet.Core.dll
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/bin/Debug/net9.0/Timesheet.Core.pdb
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/obj/Debug/net9.0/Timesheet.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/obj/Debug/net9.0/Timesheet.Core.AssemblyInfoInputs.cache
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/obj/Debug/net9.0/Timesheet.Core.AssemblyInfo.cs
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/obj/Debug/net9.0/Timesheet.Core.csproj.CoreCompileInputs.cache
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/obj/Debug/net9.0/Timesheet.Core.sourcelink.json
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/obj/Debug/net9.0/Timesheet.Core.dll
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/obj/Debug/net9.0/refint/Timesheet.Core.dll
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/obj/Debug/net9.0/Timesheet.Core.pdb
+/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/obj/Debug/net9.0/ref/Timesheet.Core.dll
