@@ -4,6 +4,9 @@ using Timesheet.Application.Services;
 using Timesheet.Application.Services.Interfaces;
 using Timesheet.Infrastructure.Repositories;
 using Timesheet.Infrastructure.Repositories.Interfaces;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.IdentityModel.Tokens;
+using System.Text;
 
 var builder = WebApplication.CreateBuilder(args);
 var cfg = builder.Configuration;

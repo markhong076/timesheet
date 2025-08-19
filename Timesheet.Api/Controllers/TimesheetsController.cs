@@ -1,6 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
 using Timesheet.Application.Services.Interfaces;
 using Timesheet.Application.Transport;
+using Microsoft.AspNetCore.Authorization;
+using System.Security.Claims;
 
 namespace Timesheet.Api.Controllers;
 

@@ -1,4 +1,4 @@
-using BCrypt.Net;
+using BC = BCrypt.Net.BCrypt;
 using Timesheet.Application.Services.Interfaces;
 using Timesheet.Application.Transport;
 using Timesheet.Infrastructure.Repositories.Interfaces;
@@ -15,7 +15,7 @@ public class AuthService : IAuthService
     public async Task<AuthResponse> SignInAsync(SignInRequest req, CancellationToken ct)
     {
         var user = await _users.GetByEmailAsync(req.Email.Trim(), ct) ?? throw new UnauthorizedAccessException("Invalid credentials");
-        if (!BCrypt.Verify(req.Password, user.PasswordHash))
+        if (!BC.Verify(req.Password, user.PasswordHash))
             throw new UnauthorizedAccessException("Invalid credentials");
         var (jwt, expires) = _tokens.Create(user);
         return new AuthResponse(new UserResponse(user.Id, user.Email, user.FullName), jwt, expires);
