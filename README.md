@@ -7,4 +7,4 @@
 # run:
   #dotnet run --project Timesheet.Api
 # start postgres:
-  
+  #psql -h localhost -p 5434 -U timesheet -d timesheet (password is timesheet)
