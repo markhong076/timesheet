@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Timesheet.Core", "Timesheet
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Timesheet.Infrastructure", "Timesheet.Infrastructure\Timesheet.Infrastructure.csproj", "{CC5E6ED9-59DE-4746-8B8E-CF19B382B45B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Timesheet.Application", "Timesheet.Application\Timesheet.Application.csproj", "{0E6DE269-1D82-4C03-800F-FD007FAF72B4}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -30,5 +32,9 @@ Global
 		{CC5E6ED9-59DE-4746-8B8E-CF19B382B45B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CC5E6ED9-59DE-4746-8B8E-CF19B382B45B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CC5E6ED9-59DE-4746-8B8E-CF19B382B45B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E6DE269-1D82-4C03-800F-FD007FAF72B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E6DE269-1D82-4C03-800F-FD007FAF72B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E6DE269-1D82-4C03-800F-FD007FAF72B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E6DE269-1D82-4C03-800F-FD007FAF72B4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
