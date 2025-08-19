@@ -19,6 +19,7 @@
   <ItemGroup>
     <ProjectReference Include="..\Timesheet.Core\Timesheet.Core.csproj" />
     <ProjectReference Include="..\Timesheet.Infrastructure\Timesheet.Infrastructure.csproj" />
+    <ProjectReference Include="..\Timesheet.Application\Timesheet.Application.csproj" />
   </ItemGroup>
 
 </Project>
