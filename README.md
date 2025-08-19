@@ -6,3 +6,5 @@
   #npm run dev
 # run:
   #dotnet run --project Timesheet.Api
+# start postgres:
+  
