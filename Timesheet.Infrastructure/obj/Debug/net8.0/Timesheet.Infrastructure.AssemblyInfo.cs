@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Timesheet.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d5787bf916d5a61eca025a2ea0420beb4083ae5e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3c6799ba66ee6b5b6256dc0c8c8009aebc561c5b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Timesheet.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Timesheet.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

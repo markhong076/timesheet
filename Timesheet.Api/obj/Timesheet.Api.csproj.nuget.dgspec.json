@@ -171,7 +171,11 @@
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
-            "projectReferences": {}
+            "projectReferences": {
+              "/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/Timesheet.Core.csproj": {
+                "projectPath": "/Users/markhong/Desktop/Desktop - Mark’s MacBook Pro/timesheet/Timesheet.Core/Timesheet.Core.csproj"
+              }
+            }
           }
         },
         "warningProperties": {
