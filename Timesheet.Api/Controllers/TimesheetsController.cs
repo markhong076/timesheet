@@ -77,47 +77,12 @@ public class TimesheetsController : ControllerBase
         return Ok(list);
     }
 
-    // /// <summary>Add a line item to a timesheet.</summary>
-    // [HttpPost("{id:guid}/items")]
-    // [ProducesResponseType(typeof(LineItemResponse), StatusCodes.Status201Created)]
-    // [ProducesResponseType(StatusCodes.Status400BadRequest)]
-    // [ProducesResponseType(StatusCodes.Status404NotFound)]
-    // public async Task<ActionResult<LineItemResponse>> AddItem(
-    //     Guid id,
-    //     [FromBody] CreateLineItemRequest req,
-    //     CancellationToken ct)
-    // {
-    //     if (req.Minutes <= 0 || req.Minutes > 24 * 60) return BadRequest("Minutes must be 1..1440.");
-    //     var li = await _svc.AddItemAsync(id, req, ct);
-    //     return CreatedAtAction(nameof(Get), new { id }, li);
-    // }
-
-    /// <summary>Update a line item.</summary>
-    // [HttpPut("{id:guid}/items/{itemId:guid}")]
-    // [ProducesResponseType(typeof(LineItemResponse), StatusCodes.Status200OK)]
-    // [ProducesResponseType(StatusCodes.Status400BadRequest)]
-    // [ProducesResponseType(StatusCodes.Status404NotFound)]
-    // public async Task<ActionResult<LineItemResponse>> UpdateItem(
-    //     Guid id,
-    //     Guid itemId,
-    //     [FromBody] UpdateLineItemRequest req,
-    //     CancellationToken ct)
-    // {
-    //     if (req.Minutes <= 0 || req.Minutes > 24 * 60) return BadRequest("Minutes must be 1..1440.");
-    //     var li = await _svc.UpdateItemAsync(id, itemId, req, ct);
-    //     return li is null ? NotFound() : Ok(li);
-    // }
-
-    /// <summary>Delete a line item.</summary>
-    // [HttpDelete("{id:guid}/items/{itemId:guid}")]
-    // [ProducesResponseType(StatusCodes.Status204NoContent)]
-    // [ProducesResponseType(StatusCodes.Status404NotFound)]
-    // public async Task<IActionResult> DeleteItem(
-    //     Guid id,
-    //     Guid itemId,
-    //     CancellationToken ct)
-    // {
-    //     var ok = await _svc.DeleteItemAsync(id, itemId, ct);
-    //     return ok ? NoContent() : NotFound();
-    // }
+    [Authorize]
+    [HttpGet("my")]
+    public async Task<ActionResult<List<TimesheetCardResponse>>> My(CancellationToken ct)
+    {
+        var userId = User.FindFirstValue(ClaimTypes.NameIdentifier) ?? User.FindFirst("sub")?.Value;
+        if (string.IsNullOrWhiteSpace(userId)) return Unauthorized();
+        return Ok(await _svc.ListByUserAsync(Guid.Parse(userId), ct));
+    }
 }
